@@ -69,8 +69,8 @@ const Products = () => {
 
                      {/* cards */}
                      {filterProducts.map((product)=> (
-                         <div className="bg-white rounded-lg shadow-md p-8 hover:shadow-xl hover:-translate-y-2 transition duration-300 cursor-pointer " key={product.id}>
-                          <img src={product.image} alt="" className="w-40 h-40 object-contain"/>
+                         <div className="bg-white rounded-lg shadow-md p-8 hover:shadow-xl hover:-translate-y-2 transition duration-300 cursor-pointer" key={product.id}>
+                          <img src={product.image} alt="" className="w-40 h-40 object-contain ml-7"/>
                           <h3 className="font-semibold">{product.name}</h3>
                           <p className="mt-2 text-blue-400 font-semibold text-xl">{product.price}</p>
                           <p>{"⭐".repeat(product.rating)}</p>
