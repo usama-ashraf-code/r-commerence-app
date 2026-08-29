@@ -18,11 +18,9 @@ const FeaturedProducts = () => {
             Browse our most popular products, loved by thousands of happy customers.
           </p>
          
-         {/* card */}
+         {/* cards */}
          <div className="grid grid-cols-4 gap-8 mt-5">
-          
            {/* card  */}
-
            {
            products.slice(0,4).map((product)=>(
            
@@ -45,12 +43,9 @@ const FeaturedProducts = () => {
                 </button>
             </div>
            ))}
-              
-          
+      
          </div>
           
-
-
      </section>
     </>
   )
